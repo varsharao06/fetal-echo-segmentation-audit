@@ -1,0 +1,14 @@
+{
+  "panels": 6,
+  "roi_pixels": 292320,
+  "first_row": {
+    "nonempty": 0,
+    "foreground_pixels": 0,
+    "identical_roi_rows": 6
+  },
+  "full_mask": {
+    "nonempty": 6,
+    "foreground_pixels": 119419,
+    "identical_roi_rows": 0
+  }
+}
